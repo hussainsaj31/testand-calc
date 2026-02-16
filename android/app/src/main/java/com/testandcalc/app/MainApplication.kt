@@ -1,4 +1,4 @@
-package com.calculatorapp
+package com.testandcalc.app
 
 import android.app.Application
 import com.facebook.react.PackageList
